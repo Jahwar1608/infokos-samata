@@ -1,0 +1,188 @@
+
+
+/* Breadcrumbs & Header */
+.catalog-header {
+    background: var(--white);
+    border-bottom: 1px solid var(--border-color);
+    padding: 32px 24px;
+}
+.catalog-header-container { max-width: 1200px; margin: 0 auto; }
+.breadcrumbs { font-size: 12px; color: var(--text-muted); margin-bottom: 16px; }
+.breadcrumbs a:hover { color: var(--primary-green); }
+.breadcrumbs .divider { margin: 0 8px; }
+.breadcrumbs .current { color: var(--primary-green); font-weight: 600; }
+.catalog-title { font-size: 32px; font-weight: 800; margin-bottom: 4px; }
+.catalog-subtitle { font-size: 14px; color: var(--text-muted); margin-bottom: 24px; }
+
+/* Custom Search Bar di Katalog */
+.catalog-search { max-width: 800px; margin: 0; }
+.search-input.full-width { flex: 2; flex-direction: row; align-items: center; gap: 12px; }
+.search-input.full-width svg { color: var(--text-muted); }
+.search-input.full-width input {
+    border: none;
+    width: 100%;
+    font-family: var(--font-main);
+    font-size: 14px;
+    outline: none;
+    background: transparent;
+}
+.search-input.location-select { flex-direction: row; align-items: center; gap: 8px; flex: 1; justify-content: center; }
+.search-input.location-select svg { color: var(--primary-green); }
+.search-input.location-select select { font-weight: 400; }
+
+/* Layout Katalog Utama (Sidebar & Grid) */
+.catalog-main { padding: 40px 24px; }
+.catalog-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+}
+
+/* Sidebar Filter */
+.filter-sidebar {
+    width: 280px;
+    flex-shrink: 0;
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 20px;
+    position: sticky;
+    top: 100px;
+}
+.filter-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--border-color); }
+.filter-header h3 { display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 700; }
+.btn-reset { background: transparent; border: none; font-family: var(--font-main); font-size: 12px; color: var(--primary-green); font-weight: 600; cursor: pointer; }
+.btn-reset:hover { text-decoration: underline; }
+
+/* Grup Filter */
+.filter-group { margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--border-color); }
+.filter-group-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; cursor: pointer; }
+.filter-group-header h4 { font-size: 14px; font-weight: 700; }
+.chevron { font-size: 12px; color: var(--text-muted); }
+
+/* Checkbox & Radio Buttons */
+.filter-options { display: flex; flex-direction: column; gap: 12px; }
+.checkbox-label, .radio-label { display: flex; align-items: center; font-size: 14px; color: var(--text-dark); cursor: pointer; position: relative; }
+.checkbox-label input, .radio-label input { position: absolute; opacity: 0; cursor: pointer; }
+.custom-check, .custom-radio { height: 16px; width: 16px; border: 1px solid var(--border-color); margin-right: 12px; display: inline-block; background-color: var(--white); }
+.custom-check { border-radius: 4px; }
+.custom-radio { border-radius: 50%; }
+
+.checkbox-label input:checked ~ .custom-check, .radio-label input:checked ~ .custom-radio {
+    background-color: var(--primary-green);
+    border-color: var(--primary-green);
+}
+.count { margin-left: auto; font-size: 12px; color: var(--text-muted); }
+
+.btn-apply { width: 100%; margin-top: 8px; margin-bottom: 12px; }
+.filter-note { font-size: 10px; color: var(--text-muted); text-align: center; }
+
+/* Bagian Kanan: Konten Katalog */
+.catalog-content { flex: 1; }
+.catalog-content-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+.catalog-content-header h2 { font-size: 20px; font-weight: 700; }
+.catalog-content-header p { font-size: 14px; color: var(--text-muted); }
+
+.sort-container { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.sort-select { padding: 8px 12px; border: 1px solid var(--border-color); border-radius: 6px; font-family: var(--font-main); font-size: 14px; background: var(--white); outline: none; }
+
+/* Penyesuaian Grid & Badge untuk Katalog */
+.catalog-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}
+.badge-tersedia { background: var(--white); color: var(--primary-green); top: 12px; left: 12px; }
+.color-putri { color: #db2777; }
+.color-putra { color: #2563eb; }
+.color-campur { color: #d97706; }
+
+/* Footer List */
+.catalog-list-footer { display: flex; justify-content: space-between; align-items: center; padding-top: 24px; border-top: 1px solid var(--border-color); font-size: 12px; color: var(--text-muted); }
+.success-text { color: var(--primary-green); display: flex; align-items: center; gap: 6px; }
+
+/* --- RESPONSIVE HALAMAN KATALOG --- */
+@media (max-width: 992px) {
+    .catalog-container {
+        flex-direction: column;
+    }
+    .filter-sidebar {
+        width: 100%;
+        position: static;
+    }
+    .catalog-content {
+        width: 100%;
+    }
+}
+
+@media (max-width: 640px) {
+    .catalog-header {
+        padding: 20px 16px;
+    }
+    .catalog-title {
+        font-size: 24px;
+    }
+    .catalog-search {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .search-input.location-select {
+        justify-content: flex-start;
+    }
+    .catalog-main {
+        padding: 24px 16px;
+    }
+    .catalog-content-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+    .catalog-grid {
+        grid-template-columns: 1fr;
+    }
+    .catalog-list-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}
+
+/* --- MOBILE 2 KOLOM 3 BARIS HORIZONTAL SCROLL UNTUK KATALOG --- */
+@media (max-width: 640px) {
+    .catalog-grid {
+        display: grid;
+        grid-template-columns: unset;
+        grid-template-rows: repeat(2, auto);
+        grid-auto-flow: column;
+        grid-auto-columns: 78%;
+        overflow-x: auto;
+        gap: 16px;
+        padding-bottom: 12px;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+    }
+    .catalog-grid .kos-card {
+        scroll-snap-align: start;
+    }
+}
+/* --- ACCORDION / BUKA-TUTUP FILTER --- */
+.filter-group-header {
+    user-select: none;
+}
+.chevron {
+    display: inline-block;
+    transition: transform 0.2s ease;
+}
+
+/* Kondisi saat filter ditutup */
+.filter-group.collapsed .filter-options {
+    display: none;
+}
+.filter-group.collapsed .filter-group-header {
+    margin-bottom: 0;
+}
+.filter-group.collapsed .chevron {
+    transform: rotate(180deg);
+}

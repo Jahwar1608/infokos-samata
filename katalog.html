@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Kos - InfoKos Samata</title>
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/katalog.css">
+</head>
+
+<body>
+
+    <!-- Navbar Utama -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="asset/logo.png" alt="Logo InfoKos Samata" class="logo-img">
+                <div class="logo-text">
+                    <strong>InfoKos</strong>
+                    <span>SAMATA</span>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="katalog.html" class="active">Katalog Kos</a></li>
+            </ul>
+            <a href="login.html" class="btn btn-primary">Login</a>
+        </div>
+    </nav>
+
+    <!-- Header Katalog -->
+    <header class="catalog-header">
+        <div class="catalog-header-container">
+            <div class="breadcrumbs">
+                <a href="index.html">Beranda</a> <span class="divider">&gt;</span> <span class="current">Katalog
+                    Kos</span>
+            </div>
+            <h1 class="catalog-title">Temukan kos yang pas.</h1>
+            <p class="catalog-subtitle">Pilihan tempat tinggal nyaman di sekitar UIN Alauddin Makassar.</p>
+
+            <!-- Search Bar Katalog -->
+            <form class="search-bar catalog-search">
+                <div class="search-input full-width">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                    <input type="text" placeholder="Cari nama kos atau kata kunci...">
+                </div>
+                <div class="search-divider"></div>
+                <div class="search-input location-select">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <select>
+                        <option value="semua">Semua lokasi</option>
+                        <option value="samata">Samata</option>
+                        <option value="romangpolong">Romangpolong</option>
+                        <option value="yasin-limpo">Yasin Limpo</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-search">Cari Kos</button>
+            </form>
+        </div>
+    </header>
+    
+    <!-- Main Content: Sidebar Filter & Grid Kos -->
+    <main class="catalog-main">
+        <div class="catalog-container">
+
+            <!-- Sidebar Filter -->
+            <aside class="filter-sidebar">
+                <div class="filter-header">
+                    <h3>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="4" y1="21" x2="4" y2="14"></line>
+                            <line x1="4" y1="10" x2="4" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="12"></line>
+                            <line x1="12" y1="8" x2="12" y2="3"></line>
+                            <line x1="20" y1="21" x2="20" y2="16"></line>
+                            <line x1="20" y1="12" x2="20" y2="3"></line>
+                            <line x1="1" y1="14" x2="7" y2="14"></line>
+                            <line x1="9" y1="8" x2="15" y2="8"></line>
+                            <line x1="17" y1="16" x2="23" y2="16"></line>
+                        </svg>
+                        Filter Kos
+                    </h3>
+                    <button class="btn-reset">Reset</button>
+                </div>
+
+                <!-- Filter Kategori -->
+                <div class="filter-group collapsed">
+                    <div class="filter-group-header">
+                        <h4>Kategori kos</h4>
+                        <span class="chevron">^</span>
+                    </div>
+                    <div class="filter-options">
+                        <label class="checkbox-label"><input type="checkbox"> <span class="custom-check"></span> Kos
+                            Putra <span class="count">2</span></label>
+                        <label class="checkbox-label"><input type="checkbox"> <span class="custom-check"></span> Kos
+                            Putri <span class="count">3</span></label>
+                        <label class="checkbox-label"><input type="checkbox"> <span class="custom-check"></span> Campur
+                            <span class="count">1</span></label>
+                    </div>
+                </div>
+
+                <!-- Filter Harga -->
+                <div class="filter-group collapsed">
+                    <div class="filter-group-header">
+                        <h4>Harga per bulan</h4>
+                        <span class="chevron">^</span>
+                    </div>
+                    <div class="filter-options">
+                        <label class="radio-label"><input type="radio" name="harga" checked> <span
+                                class="custom-radio"></span> Semua harga</label>
+                        <label class="radio-label"><input type="radio" name="harga"> <span class="custom-radio"></span>
+                            Di bawah Rp500.000</label>
+                        <label class="radio-label"><input type="radio" name="harga"> <span class="custom-radio"></span>
+                            Rp500.000 - Rp1.000.000</label>
+                        <label class="radio-label"><input type="radio" name="harga"> <span class="custom-radio"></span>
+                            Di atas Rp1.000.000</label>
+                    </div>
+                </div>
+
+                <!-- Filter Fasilitas -->
+                <div class="filter-group collapsed">
+                    <div class="filter-group-header">
+                        <h4>Fasilitas</h4>
+                        <span class="chevron">^</span>
+                    </div>
+                    <div class="filter-options">
+                        <label class="checkbox-label"><input type="checkbox"> <span class="custom-check"></span>
+                            Wi-Fi</label>
+                        <label class="checkbox-label"><input type="checkbox"> <span class="custom-check"></span> Kamar
+                            mandi dalam</label>
+                        <label class="checkbox-label"><input type="checkbox"> <span class="custom-check"></span>
+                            AC</label>
+                        <label class="checkbox-label"><input type="checkbox"> <span class="custom-check"></span> Dapur
+                            bersama</label>
+                        <label class="checkbox-label"><input type="checkbox"> <span class="custom-check"></span> Parkir
+                            motor</label>
+                    </div>
+                </div>
+
+                <button class="btn btn-primary btn-apply">Terapkan Filter</button>
+                <p class="filter-note">Atur pilihan untuk kos yang lebih pas.</p>
+            </aside>
+
+            <!-- Bagian Kanan: Grid Kos -->
+            <section class="catalog-content">
+                <div class="catalog-content-header">
+                    <div>
+                        <h2>6 kos ditemukan</h2>
+                        <p>di Samata & sekitarnya</p>
+                    </div>
+                    <div class="sort-container">
+                        <label>Urutkan:</label>
+                        <select class="sort-select">
+                            <option>Paling relevan</option>
+                            <option>Harga terendah</option>
+                            <option>Harga tertinggi</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Grid Kos -->
+                <div class="kos-grid catalog-grid">
+                    <!-- Kos 1 -->
+                    <div class="kos-card">
+                        <div class="card-image">
+                            <span class="badge badge-tersedia">&bull; Tersedia</span>
+                            <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Kos Pondok Samata">
+                        </div>
+                        <div class="card-content">
+                            <span class="card-area color-putri">Putri</span>
+                            <h3 class="kos-name">Kos Pondok Samata</h3>
+                            <p class="kos-distance">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                Samata &bull; 500 m dari kampus
+                            </p>
+                            <p class="kos-facilities">Wi-Fi &bull; Kamar mandi dalam</p>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <strong>Rp650.000</strong>
+                                <span>/bulan</span>
+                            </div>
+                            <a href="detail.html?id=1" class="btn btn-outline">Lihat Detail &gt;</a>
+                        </div>
+                    </div>
+
+                    <!-- Kos 2 -->
+                    <div class="kos-card">
+                        <div class="card-image">
+                            <span class="badge badge-tersedia">&bull; Tersedia</span>
+                            <img src="https://images.unsplash.com/photo-1598928506311-c55dd1219b16?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Kos Green House">
+                        </div>
+                        <div class="card-content">
+                            <span class="card-area color-putra">Putra</span>
+                            <h3 class="kos-name">Kos Green House</h3>
+                            <p class="kos-distance">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                Romangpolong &bull; 1.2 km dari kampus
+                            </p>
+                            <p class="kos-facilities">Wi-Fi &bull; AC &bull; Parkir motor</p>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <strong>Rp750.000</strong>
+                                <span>/bulan</span>
+                            </div>
+                            <a href="detail.html?id=2" class="btn btn-outline">Lihat Detail &gt;</a>
+                        </div>
+                    </div>
+
+                    <!-- Kos 3 -->
+                    <div class="kos-card">
+                        <div class="card-image">
+                            <span class="badge badge-tersedia">&bull; Tersedia</span>
+                            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Kos Griya Mahasiswa">
+                        </div>
+                        <div class="card-content">
+                            <span class="card-area color-putri">Putri</span>
+                            <h3 class="kos-name">Kos Griya Mahasiswa</h3>
+                            <p class="kos-distance">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                Yasin Limpo &bull; 800 m dari kampus
+                            </p>
+                            <p class="kos-facilities">Wi-Fi &bull; Dapur bersama</p>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <strong>Rp550.000</strong>
+                                <span>/bulan</span>
+                            </div>
+                            <a href="detail.html?id=3" class="btn btn-outline">Lihat Detail &gt;</a>
+                        </div>
+                    </div>
+
+                    <!-- Kos 4 -->
+                    <div class="kos-card">
+                        <div class="card-image">
+                            <span class="badge badge-tersedia">&bull; Tersedia</span>
+                            <img src="https://images.unsplash.com/photo-1630699144867-37acec97df10?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Kos Pelangi Samata">
+                        </div>
+                        <div class="card-content">
+                            <span class="card-area color-putri">Putri</span>
+                            <h3 class="kos-name">Kos Pelangi Samata</h3>
+                            <p class="kos-distance">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                Samata &bull; 1.5 km dari kampus
+                            </p>
+                            <p class="kos-facilities">Wi-Fi &bull; Dapur bersama</p>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <strong>Rp450.000</strong>
+                                <span>/bulan</span>
+                            </div>
+                            <a href="detail.html?id=4" class="btn btn-outline">Lihat Detail &gt;</a>
+                        </div>
+                    </div>
+
+                    <!-- Kos 5 -->
+                    <div class="kos-card">
+                        <div class="card-image">
+                            <span class="badge badge-tersedia">&bull; Tersedia</span>
+                            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Kos Harmoni Residence">
+                        </div>
+                        <div class="card-content">
+                            <span class="card-area color-campur">Campur</span>
+                            <h3 class="kos-name">Kos Harmoni Residence</h3>
+                            <p class="kos-distance">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                Romangpolong &bull; 1.8 km dari kampus
+                            </p>
+                            <p class="kos-facilities">Wi-Fi &bull; AC &bull; Kamar mandi dalam</p>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <strong>Rp900.000</strong>
+                                <span>/bulan</span>
+                            </div>
+                            <a href="detail.html?id=5" class="btn btn-outline">Lihat Detail &gt;</a>
+                        </div>
+                    </div>
+
+                    <!-- Kos 6 -->
+                    <div class="kos-card">
+                        <div class="card-image">
+                            <span class="badge badge-tersedia">&bull; Tersedia</span>
+                            <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                                alt="Kos Andalan Samata">
+                        </div>
+                        <div class="card-content">
+                            <span class="card-area color-putra">Putra</span>
+                            <h3 class="kos-name">Kos Andalan Samata</h3>
+                            <p class="kos-distance">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                Yasin Limpo &bull; 600 m dari kampus
+                            </p>
+                            <p class="kos-facilities">Wi-Fi &bull; AC &bull; Parkir motor</p>
+                        </div>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <strong>Rp1.100.000</strong>
+                                <span>/bulan</span>
+                            </div>
+                            <a href="detail.html?id=6" class="btn btn-outline">Lihat Detail &gt;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer List -->
+                <div class="catalog-list-footer">
+                    <p>Menampilkan 6 dari 6 kos</p>
+                    <p class="success-text">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="20 6 9 17 4 12"></polyline>
+                        </svg>
+                        Semua pilihan kos sudah ditampilkan.
+                    </p>
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer Utama -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <strong>InfoKos Samata</strong>
+                <p>Dekat kampus. Pas di kantong.</p>
+            </div>
+            <div class="footer-right">
+                <p>Direktori kos sekitar UIN Alauddin Makassar</p>
+                <small>Pratinjau direktori &bull; Data & foto kos ilustratif</small>
+            </div>
+        </div>
+    </footer>
+    <script src="js/data-kos.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/katalog.js"></script>
+</body>
+
+</html>

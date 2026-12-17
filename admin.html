@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - InfoKos Samata</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body class="admin-body">
+
+    <!-- Layout Dashboard -->
+    <div class="admin-layout">
+
+        <!-- Sidebar Admin -->
+        <aside class="admin-sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <img src="asset/logo.png" alt="Logo InfoKos Samata" class="logo-img">
+                    <div class="logo-text">
+                        <strong>InfoKos</strong>
+                        <span>SAMATA</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-menu-group">
+                <p class="menu-label">MENU UTAMA</p>
+                <ul class="sidebar-nav">
+                    <li><a href="admin.html" class="active">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="3" y="3" width="7" height="7"></rect>
+                                <rect x="14" y="3" width="7" height="7"></rect>
+                                <rect x="14" y="14" width="7" height="7"></rect>
+                                <rect x="3" y="14" width="7" height="7"></rect>
+                            </svg>
+                            Dashboard
+                        </a></li>
+                    <li><a href="index.html">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                            </svg>
+                            Kembali ke Beranda
+                        </a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-footer">
+                <a href="login.html" class="btn-logout">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                        <polyline points="16 17 21 12 16 7"></polyline>
+                        <line x1="21" y1="12" x2="9" y2="12"></line>
+                    </svg>
+                    Logout
+                </a>
+                <p class="admin-copyright">InfoKos Samata - Admin</p>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="admin-main">
+
+            <!-- Topbar -->
+            <header class="admin-topbar">
+                <div class="topbar-left">
+                    <span class="topbar-title">Admin panel</span>
+                </div>
+                <div class="topbar-right">
+                    <span class="topbar-location">Samata, Gowa</span>
+                    <div class="admin-profile">
+                        <div class="profile-info">
+                            <strong>Admin Samata</strong>
+                            <span>Administrator</span>
+                        </div>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                </div>
+            </header>
+
+            <div class="admin-content">
+
+                <!-- Page Header -->
+                <div class="page-header">
+                    <div>
+                        <h1>Dashboard</h1>
+                        <p>Pantau data kos dan kelola pengajuan survei mahasiswa.</p>
+                    </div>
+                    <div class="date-badge">Senin, 16 November 2026</div>
+                </div>
+
+                <!-- KPI Cards -->
+                <div class="kpi-grid">
+                    <div class="kpi-card">
+                        <div class="kpi-header">
+                            <span class="kpi-title">Total Kos</span>
+                            <div class="kpi-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                </svg></div>
+                        </div>
+                        <strong class="kpi-value">24</strong>
+                        <span class="kpi-desc">Kos terdaftar di Samata</span>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-header">
+                            <span class="kpi-title">Kamar Tersedia</span>
+                            <div class="kpi-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                </svg></div>
+                        </div>
+                        <strong class="kpi-value">86</strong>
+                        <span class="kpi-desc">Siap untuk dihuni</span>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-header">
+                            <span class="kpi-title">Pengajuan Masuk</span>
+                            <div class="kpi-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                </svg></div>
+                        </div>
+                        <strong class="kpi-value">28</strong>
+                        <span class="kpi-desc color-warning">12 pengajuan menunggu</span>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-header">
+                            <span class="kpi-title">Kos Terpopuler</span>
+                            <div class="kpi-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg></div>
+                        </div>
+                        <strong class="kpi-value kpi-text">Kos Andalan Samata</strong>
+                        <span class="kpi-desc">18 pengajuan survei</span>
+                    </div>
+                </div>
+
+                <!-- Table Section -->
+                <div class="table-container">
+
+                    <!-- Table Header -->
+                    <div class="table-header">
+                        <div class="table-title-box">
+                            <h2>Daftar Pengajuan Survei Masuk</h2>
+                            <p>Tinjau pengajuan dan konfirmasi jadwal survei mahasiswa.</p>
+                        </div>
+                        
+                    </div>
+
+                    <!-- Table Filters & Search -->
+                    <div class="table-controls">
+                        <div class="filter-tabs">
+                            <button class="tab active">Semua <span>28</span></button>
+                            <button class="tab">Menunggu <span>12</span></button>
+                            <button class="tab">Disetujui <span>13</span></button>
+                            <button class="tab">Ditolak <span>3</span></button>
+                        </div>
+                        <div class="table-search">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                            <input type="text" placeholder="Cari nama, NIM, atau kos...">
+                        </div>
+                    </div>
+
+                    <!-- The Table -->
+                    <div class="table-responsive">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Nama Mahasiswa</th>
+                                    <th>NIM</th>
+                                    <th>Nama Kos</th>
+                                    <th>Tanggal Survei</th>
+                                    <th>No WA</th>
+                                    <th>Status</th>
+                                    <th>Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tabel-survei">
+                                <!-- Baris Data 1 -->
+                                <tr>
+                                    <td><strong>Nurul Aisyah</strong></td>
+                                    <td>60200123018</td>
+                                    <td>Kos Andalan Samata</td>
+                                    <td>18 Nov 2026</td>
+                                    <td>0812 3456 7810</td>
+                                    <td><span class="status-badge status-menunggu">Menunggu</span></td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <button class="btn-action btn-approve">Approve</button>
+                                            <button class="btn-action btn-delete">Delete</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <!-- Baris Data 2 -->
+                                <tr>
+                                    <td><strong>Muhammad Fadil</strong></td>
+                                    <td>60200123042</td>
+                                    <td>Kos Green Samata</td>
+                                    <td>18 Nov 2026</td>
+                                    <td>0852 4132 0967</td>
+                                    <td><span class="status-badge status-menunggu">Menunggu</span></td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <button class="btn-action btn-approve">Approve</button>
+                                            <button class="btn-action btn-delete">Delete</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <!-- Baris Data 3 -->
+                                <tr>
+                                    <td><strong>Siti Rahmawati</strong></td>
+                                    <td>60200123028</td>
+                                    <td>Pondok Al-Ikhlas</td>
+                                    <td>19 Nov 2026</td>
+                                    <td>0821 9045 1236</td>
+                                    <td><span class="status-badge status-disetujui">Disetujui</span></td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <button class="btn-action btn-disabled" disabled>Approve</button>
+                                            <button class="btn-action btn-delete">Delete</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <!-- Baris Data 4 -->
+                                <tr>
+                                    <td><strong>Andi Rizky Pratama</strong></td>
+                                    <td>60200123057</td>
+                                    <td>Kos Andalan Samata</td>
+                                    <td>19 Nov 2026</td>
+                                    <td>0813 5567 8902</td>
+                                    <td><span class="status-badge status-menunggu">Menunggu</span></td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <button class="btn-action btn-approve">Approve</button>
+                                            <button class="btn-action btn-delete">Delete</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <!-- Baris Data 5 -->
+                                <tr>
+                                    <td><strong>Fitria Ramadhani</strong></td>
+                                    <td>60200123031</td>
+                                    <td>Wisma Mahasiswa</td>
+                                    <td>20 Nov 2026</td>
+                                    <td>0853 9980 2461</td>
+                                    <td><span class="status-badge status-disetujui">Disetujui</span></td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <button class="btn-action btn-disabled" disabled>Approve</button>
+                                            <button class="btn-action btn-delete">Delete</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <!-- Baris Data 6 -->
+                                <tr>
+                                    <td><strong>Muhammad Ilham</strong></td>
+                                    <td>60200123064</td>
+                                    <td>Kos Pelangi Samata</td>
+                                    <td>20 Nov 2026</td>
+                                    <td>0822 7416 8035</td>
+                                    <td><span class="status-badge status-ditolak">Ditolak</span></td>
+                                    <td>
+                                        <div class="action-buttons">
+                                            <button class="btn-action btn-disabled" disabled>Approve</button>
+                                            <button class="btn-action btn-delete">Delete</button>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Table Footer / Pagination -->
+                    <div class="table-footer">
+                        <span class="table-info">Menampilkan 1-6 dari 28 pengajuan</span>
+                        
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Dashboard Footer -->
+            <div class="dashboard-footer">
+                <span>&copy; 2026 InfoKos Samata</span>
+                <span>Data contoh untuk pratinjau dashboard</span>
+            </div>
+
+        </main>
+    </div>
+    <script src="js/data-kos.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+
+</html>

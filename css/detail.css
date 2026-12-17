@@ -1,0 +1,140 @@
+/* --- HALAMAN DETAIL KOS --- */
+
+.detail-page { padding: 32px 24px; }
+.detail-container { max-width: 1200px; margin: 0 auto; }
+
+/* Breadcrumbs (Override spesifik detail) */
+.breadcrumbs { font-size: 12px; color: var(--text-muted); margin-bottom: 24px; }
+.breadcrumbs a:hover { color: var(--primary-green); text-decoration: underline; }
+.breadcrumbs .divider { margin: 0 8px; }
+.breadcrumbs .current { color: var(--primary-green); font-weight: 600; }
+
+/* Galeri Foto */
+.gallery-section { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; margin-bottom: 32px; height: 400px; }
+.gallery-main { position: relative; border-radius: 12px 0 0 12px; overflow: hidden; }
+.gallery-main img { width: 100%; height: 100%; object-fit: cover; }
+.gallery-side { display: flex; flex-direction: column; gap: 16px; }
+.gallery-side img { width: 100%; height: 100%; object-fit: cover; }
+.gallery-side img:first-child { border-radius: 0 12px 0 0; }
+.gallery-side img:last-child { border-radius: 0 0 12px 0; }
+.btn-gallery {
+    position: absolute;
+    bottom: 16px;
+    right: 16px;
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    font-family: var(--font-main);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Layout Utama */
+.detail-layout { display: flex; gap: 32px; align-items: flex-start; }
+.detail-content { flex: 2; display: flex; flex-direction: column; gap: 24px; }
+.detail-sidebar { flex: 1; position: sticky; top: 100px; }
+
+/* Box Konten Kiri */
+.content-box { background: var(--white); border: 1px solid var(--border-color); border-radius: 12px; padding: 24px; }
+.content-box h2 { font-size: 18px; font-weight: 700; margin-bottom: 16px; border-bottom: 1px solid var(--border-color); padding-bottom: 12px; }
+
+/* Info Header */
+.badge-group { display: flex; gap: 8px; margin-bottom: 12px; }
+.badge-putra { background: #eff6ff; color: #2563eb; padding: 4px 12px; border-radius: 4px; font-size: 10px; font-weight: 700; }
+.badge-tersedia { background: var(--light-green); color: var(--primary-green); padding: 4px 12px; border-radius: 4px; font-size: 10px; font-weight: 700; }
+.kos-title { font-size: 28px; font-weight: 800; margin-bottom: 12px; }
+.kos-address { display: flex; align-items: flex-start; gap: 8px; font-size: 14px; color: var(--text-muted); margin-bottom: 16px; line-height: 1.5; }
+.kos-address svg { flex-shrink: 0; margin-top: 2px; }
+.kos-distance-badge { display: inline-flex; align-items: center; gap: 8px; background: var(--light-green); color: var(--primary-green); padding: 8px 16px; border-radius: 6px; font-size: 12px; font-weight: 600; }
+
+/* Grid Fasilitas */
+.facility-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.facility-item { display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--text-dark); }
+
+/* List Peraturan */
+.rules-list { display: flex; flex-direction: column; gap: 12px; }
+.rules-list li { display: flex; align-items: flex-start; gap: 12px; font-size: 14px; color: var(--text-dark); line-height: 1.5; }
+.rules-list svg { flex-shrink: 0; margin-top: 2px; }
+
+/* Teks Deskripsi */
+.description-text { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+
+/* Form Sidebar Kanan */
+.sidebar-card { background: var(--white); border: 1px solid var(--border-color); border-radius: 12px; padding: 24px; box-shadow: 0 10px 15px rgba(0,0,0,0.03); }
+.price-section { margin-bottom: 20px; }
+.price-label { font-size: 12px; color: var(--text-muted); display: block; margin-bottom: 4px; }
+.price-amount { display: flex; align-items: baseline; gap: 6px; margin-bottom: 8px; }
+.price-amount strong { font-size: 28px; font-weight: 800; color: var(--primary-green); }
+.price-amount span { font-size: 12px; color: var(--text-muted); }
+.price-note { font-size: 10px; color: var(--text-muted); }
+.divider-line { border: none; border-top: 1px solid var(--border-color); margin-bottom: 20px; }
+
+.form-section h3 { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
+.form-desc { font-size: 12px; color: var(--text-muted); margin-bottom: 20px; line-height: 1.5; }
+
+.survey-form .form-group { margin-bottom: 16px; }
+.survey-form label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 8px; color: var(--text-dark); }
+.survey-form label span { font-weight: 400; color: var(--text-muted); }
+.survey-form input, .survey-form textarea { width: 100%; border: 1px solid var(--border-color); padding: 10px 12px; border-radius: 6px; font-family: var(--font-main); font-size: 14px; outline: none; transition: 0.2s; }
+.survey-form input:focus, .survey-form textarea:focus { border-color: var(--primary-green); }
+.survey-form textarea { resize: vertical; }
+
+.form-alert { display: flex; align-items: flex-start; gap: 8px; background: var(--bg-light); border: 1px solid var(--border-color); padding: 12px; border-radius: 6px; font-size: 10px; color: var(--text-muted); margin-bottom: 20px; line-height: 1.5; }
+.form-alert svg { flex-shrink: 0; margin-top: 1px; }
+
+.btn-full { width: 100%; gap: 8px; padding: 12px; font-size: 14px; margin-bottom: 12px; }
+.required-note { font-size: 10px; color: var(--text-muted); text-align: left; }
+
+/* --- RESPONSIVE HALAMAN DETAIL --- */
+@media (max-width: 992px) {
+    .detail-layout {
+        flex-direction: column;
+    }
+    .detail-content, .detail-sidebar {
+        width: 100%;
+        position: static;
+    }
+    .gallery-section {
+        height: auto;
+        grid-template-columns: 1fr;
+    }
+    .gallery-main {
+        height: 280px;
+        border-radius: 12px;
+    }
+    .gallery-side {
+        flex-direction: row;
+        height: 150px;
+    }
+    .gallery-side img:first-child,
+    .gallery-side img:last-child {
+        border-radius: 12px;
+    }
+}
+
+@media (max-width: 640px) {
+    .detail-page {
+        padding: 20px 16px;
+    }
+    .gallery-main {
+        height: 220px;
+    }
+    .gallery-side {
+        height: 110px;
+    }
+    .kos-title {
+        font-size: 22px;
+    }
+    .facility-grid {
+        grid-template-columns: 1fr;
+    }
+    .content-box, .sidebar-card {
+        padding: 18px;
+    }
+}
